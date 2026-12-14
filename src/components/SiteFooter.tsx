@@ -18,7 +18,7 @@ export function SiteFooter() {
               height={36}
               loading="lazy"
               decoding="async"
-              className="size-9 rounded-lg ring-1 ring-emerald-400/35"
+              className="size-9 rounded-lg ring-emerald-400/35 transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <span>
               Evo<span className="text-[#34D399]">player</span>

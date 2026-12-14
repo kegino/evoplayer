@@ -47,7 +47,7 @@ export function SiteHeader() {
             width={36}
             height={36}
             decoding="async"
-            className="size-9 rounded-lg ring-1 ring-emerald-400/35 shadow-[0_0_16px_rgba(52,211,153,0.4)] transition-transform duration-200 group-hover:scale-105"
+            className="size-9 rounded-lg ring-emerald-400/35 shadow-[0_0_16px_rgba(52,211,153,0.4)] transition-transform duration-200 group-hover:scale-105 drop-shadow-sm"
           />
           <span className="tracking-tight">
             Evo<span className="text-[#34D399]">player</span>
